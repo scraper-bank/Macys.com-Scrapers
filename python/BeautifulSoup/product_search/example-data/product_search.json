@@ -1,0 +1,4751 @@
+{
+  "breadcrumbs": null,
+  "pagination": {
+    "currentPage": 1,
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "nextPageUrl": "https://www.macys.com/shop/featured/designer-handbags/Pageindex/2",
+    "previousPageUrl": null,
+    "totalPages": null
+  },
+  "products": [
+    {
+      "additionalImages": [
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27260047_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27260045_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27260046_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27260047_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 319,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27260042_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bella Medium Leather Shoulder Bag",
+      "preDiscountPrice": 450,
+      "price": 270,
+      "productId": "19003279",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-medium-leather-shoulder-bag?ID=19003279",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32538539_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32538538_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/32538542_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32538540_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32538539_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 35,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/32538537_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Baldwin Large Laser-cut Shoulder Bag",
+      "preDiscountPrice": 448,
+      "price": 201.6,
+      "productId": "17850814",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-large-laser-cut-shoulder-with-leather-wrapped-rounded-handle?ID=17850814&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Sloane Mews Medium Zip Top Grab Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34649832_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Mews Medium Zip Top Grab Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34549219_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Mews Medium Zip Top Grab Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34556147_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Mews Medium Zip Top Grab Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34649832_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 3,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Radley London",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Sloane Mews Medium Zip Top Grab Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34549218_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Sloane Mews Medium Zip Top Grab Satchel Bag",
+      "preDiscountPrice": 348,
+      "price": 208.8,
+      "productId": "24388387",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/radley-london-sloane-mews-medium-zip-top-grab-satchel-bag?ID=24388387&swatchColor=Chocolate",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Women's Crinoline Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34538182_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34538180_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34538179_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34538181_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34538182_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 8,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Women's Crinoline Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34538183_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Women's Crinoline Satchel Bag",
+      "preDiscountPrice": 448,
+      "price": 201.6,
+      "productId": "24640745",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-womens-crinoline-satchel-handbag?ID=24640745&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34369307_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34369305_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34369304_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34369302_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34369303_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34369307_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.7,
+        "reviewCount": 7,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Clearance",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "kate spade new york",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Deco Large Pebbled Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34369306_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Deco Large Pebbled Leather Shoulder Bag",
+      "preDiscountPrice": null,
+      "price": 238.8,
+      "productId": "25181690",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/kate-spade-new-york-deco-large-pebbled-leather-shoulder-bag?ID=25181690&swatchColor=Blackberry Jam",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29135138_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/29135135_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/29135136_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/29135137_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29135138_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 26,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/29135133_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Glenwood Quilted Croc Shoulder with Tassel Detail",
+      "preDiscountPrice": 488,
+      "price": 219.6,
+      "productId": "21039439",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-glenwood-quilted-croc-shoulder-with-tassel-detail?ID=21039439",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32538506_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32538498_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/32538522_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/32538501_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32538506_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 31,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32538514_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Baldwin Laser-cut Mini Shoulder Bag",
+      "preDiscountPrice": 348,
+      "price": 156.6,
+      "productId": "22315069",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-laser-cut-mini-shoulder-bag?ID=22315069&swatchColor=Smoky Olive",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32522134_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32522128_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32522129_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32522130_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/32522131_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/32522132_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32522134_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 14,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32522103_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Glenwood Quilted Croc Top Handle Satchel with Tassel Detail",
+      "preDiscountPrice": 498,
+      "price": 224.1,
+      "productId": "22493000",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-glenwood-quilted-croc-top-handle-satchel-with-tassel-detail?ID=22493000",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34020936_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33786921_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33786918_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33786917_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33786919_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34523660_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34020936_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 30,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lafayette Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33786410_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Lafayette Leather Crossbody Bag",
+      "preDiscountPrice": 248,
+      "price": 111.6,
+      "productId": "23268780",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-lafayette-leather-crossbody-bag?ID=23268780&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Women's Crinoline Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34538164_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34538162_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34538161_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34538163_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Crinoline Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34538164_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 9,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Women's Crinoline Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34538165_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Women's Crinoline Crossbody Bag",
+      "preDiscountPrice": 348,
+      "price": 156.6,
+      "productId": "24640746",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-womens-crinoline-crossbody-handbag?ID=24640746&swatchColor=Tempest",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34454734_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34454732_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34454731_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34740907_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34740906_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34454733_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34454734_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 14,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34454730_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Malverne Convertible Small Crossbody Handbag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "24404694",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-malverne-convertible-small-crossbody-handbag?ID=24404694&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/32732695_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32732693_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32732694_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32732696_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/32732695_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 43,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/32732691_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Glenwood Leather Shoulder with Tassel Detail",
+      "preDiscountPrice": 388,
+      "price": 174.6,
+      "productId": "19426591",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-glenwood-leather-shoulder-with-tassel-detail?ID=19426591&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34900639_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34900642_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34900641_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34900639_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34900626_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Laila Leather Small Satchel Bag",
+      "preDiscountPrice": null,
+      "price": 258,
+      "productId": "24607455",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-laila-leather-small-satchel-bag?ID=24607455&swatchColor=Rosewood",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34600576_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34600573_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34600574_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34600572_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34600576_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 40,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34600570_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Lafayette Small Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "24352703",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-lafayette-small-shoulder-handbag?ID=24352703&swatchColor=Silver",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Gigi Stampatto 15&quot;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/29834430_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampatto 15&quot;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/26907459_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampatto 15&quot;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/29834424_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampatto 15&quot;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/29834425_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampatto 15&quot;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29834428_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampatto 15&quot;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/29834430_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 14,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Teddy Blake",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Gigi Stampatto 15\"",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/26907466_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Gigi Stampatto 15\"",
+      "preDiscountPrice": 675,
+      "price": 607.5,
+      "productId": "18299048",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/teddy-blake-gigi-stampatto-15?ID=18299048&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Ava Croco  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29835678_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava Croco  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/26907399_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava Croco  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/29835675_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava Croco  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/29835677_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava Croco  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29835688_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava Croco  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29835678_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 34,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Teddy Blake",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Ava Croco  14\"",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/26907408_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Ava Croco  14\"",
+      "preDiscountPrice": 675,
+      "price": 607.5,
+      "productId": "19168694",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/ava-croco-14-x22?ID=19168694&swatchColor=Beige",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34211477_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34211476_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34211479_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34211478_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34211477_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 74,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34211475_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Emilia Large East West Center Zip Tote Bag",
+      "preDiscountPrice": 298,
+      "price": 99,
+      "productId": "24085141",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-emilia-extra-large-east-west-center-zip-tote-bag?ID=24085141&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29909291_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27136746_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27136747_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27136748_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27136749_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27136750_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27136752_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/27136754_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27136755_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27172348_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27172351_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27172352_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27172353_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29909291_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 73,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27136743_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Amagansett Soft-Rolled Leather Shoulder with Sculpted Magnet Closure",
+      "preDiscountPrice": 328,
+      "price": 147.6,
+      "productId": "17850815",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-amagansett-soft-rolled-leather-shoulder-with-sculpted-magnet-closure?ID=17850815&swatchColor=Black/gold",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Gigi Stampato  11&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30353998_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampato  11&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/26907552_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampato  11&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29835871_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampato  11&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/30034992_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampato  11&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/30035052_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Gigi Stampato  11&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30353998_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 25,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Teddy Blake",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Gigi Stampato  11\"",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/26907541_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Gigi Stampato  11\"",
+      "preDiscountPrice": 520,
+      "price": 468,
+      "productId": "18651188",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/gigi-stampato-11-x22?ID=18651188&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Ava  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/28931139_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/28931129_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Ava  14&#x22;",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/28931139_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 36,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Teddy Blake",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Ava  14\"",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/28931124_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Ava  14\"",
+      "preDiscountPrice": 660,
+      "price": 594,
+      "productId": "19072086",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/ava-14-x22?ID=19072086&swatchColor=Cream",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27140268_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27140257_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27140260_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27140262_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27140263_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/27140264_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27140265_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27140267_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27140268_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 10,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bellerose Python Hobo",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27140256_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bellerose Python Hobo",
+      "preDiscountPrice": 498,
+      "price": 224.1,
+      "productId": "17850797",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-bellerose-python-hobo?ID=17850797",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27140480_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27489683_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/27489684_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27489685_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27489686_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27140481_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27140482_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/27140484_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27140486_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27140487_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27140488_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27489682_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27140480_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.5,
+        "reviewCount": 47,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bellmore Extra Large Hobo With Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27489679_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bellmore Extra Large Hobo With Bezel Strap",
+      "preDiscountPrice": 398,
+      "price": 119.4,
+      "productId": "17850798",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-bellmore-extra-large-hobo-with-bezel-strap?ID=17850798&swatchColor=Zinc",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34201990_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33258652_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33258653_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/33258654_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33258655_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34201990_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 69,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33258651_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+      "preDiscountPrice": 398,
+      "price": 222.88,
+      "productId": "23098965",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-womens-nolita-large-nubuck-hobo-shoulder-bag?ID=23098965&swatchColor=Husk",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34300352_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33504890_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33504889_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33504887_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33504888_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34300353_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34300354_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34300355_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34300352_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 4,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Lauren Ralph Lauren",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33504879_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Leather Medium Tasha East-West Bag",
+      "preDiscountPrice": 325,
+      "price": 127.43,
+      "productId": "23635585",
+      "promotions": null,
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/lauren-ralph-lauren-tasha-medium-east-west-bag?ID=23635585",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Sonny Medium Hobo Shoulder",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/30902323_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sonny Medium Hobo Shoulder",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/30902324_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sonny Medium Hobo Shoulder",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/30902322_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sonny Medium Hobo Shoulder",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/30902323_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 106,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Sonny Medium Hobo Shoulder",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/30902320_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Sonny Medium Hobo Shoulder",
+      "preDiscountPrice": 358,
+      "price": 200.48,
+      "productId": "20571551",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-sonny-medium-hobo-shoulder?ID=20571551",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34586172_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34968145_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/35427878_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34968142_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34968143_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34875879_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34875880_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/35025612_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34586172_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.5,
+        "reviewCount": 4,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Patricia Nash",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Suede Vivienne Frame Kisslock Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/35427875_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Suede Vivienne Frame Kisslock Crossbody Bag",
+      "preDiscountPrice": 299,
+      "price": 209.3,
+      "productId": "24244243",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/patricia-nash-vivienne-suede-kisslock-frame-leather-crossbody-bag?ID=24244243&swatchColor=Cognac",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33790321_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33790306_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33790316_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33790312_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33790308_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33790317_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valerie Satchel Bag ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33790321_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 16,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Valerie Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33790285_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Valerie Satchel Bag",
+      "preDiscountPrice": 348,
+      "price": 156.6,
+      "productId": "23512968",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-valerie-satchel-bag?ID=23512968",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/35835014_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/35835015_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/35835009_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/35835007_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/35835012_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/35835011_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/35835010_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/35835013_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/35835014_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 396,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/35835008_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Brooklyn Medium Leather Shoulder Bag 28",
+      "preDiscountPrice": null,
+      "price": 295,
+      "productId": "18688422",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-brooklyn-medium-leather-shoulder-bag-28?ID=18688422&swatchColor=Brass/Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27323962_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27323960_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27323961_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27323962_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 145,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27323958_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bella Small Pebbled Leather Tote Bag",
+      "preDiscountPrice": 295,
+      "price": 177,
+      "productId": "19003280",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-small-pebbled-leather-tote-bag?ID=19003280",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34211467_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34211468_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34211467_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 65,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34211466_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Small Emilia Satchel Bag",
+      "preDiscountPrice": 258,
+      "price": 99,
+      "productId": "24085139",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-emilia-satchel-small-bag?ID=24085139",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31858635_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31858618_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31858619_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/31858620_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31858635_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 202,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31858615_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Adele Bucket Bag",
+      "preDiscountPrice": 198,
+      "price": 118.8,
+      "productId": "21227299",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-adele-bucket-bag?ID=21227299&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33770395_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/33770394_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33770396_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33770398_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33770395_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 12,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33770393_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+      "preDiscountPrice": 258,
+      "price": 116.1,
+      "productId": "24229956",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-micro-crossbody-bag-with-charm-hangoff?ID=24229956",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34856788_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34856786_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34856785_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34856787_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34856788_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 8,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34856789_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Lourdes Small Crossbody Bag",
+      "preDiscountPrice": 198,
+      "price": 89.1,
+      "productId": "24390846",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-lourdes-small-crossbody-bag?ID=24390846&swatchColor=Black/Gold",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/35223579_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/35223565_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/35223570_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/35223561_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/35223564_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/35223563_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/35223566_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/35223579_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 463,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Clearance",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Brahmin",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Duxbury Medium Leather Melbourne Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/35223568_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Duxbury Medium Leather Melbourne Satchel Bag",
+      "preDiscountPrice": null,
+      "price": 220.5,
+      "productId": "17350153",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/brahmin-duxbury-leather-satchel-bag?ID=17350153&swatchColor=Chantilly",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33258738_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33258737_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33258738_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 47,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33258736_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+      "preDiscountPrice": 228,
+      "price": 127.68,
+      "productId": "23159580",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-small-top-zip-pouchette-crossbody-bag?ID=23159580&swatchColor=Luggage",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Mercerie Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34745663_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Mercerie Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34745662_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Mercerie Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34745663_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Mercerie Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34745664_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Mercerie Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "24172804",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-mercerie-shoulder-bag?ID=24172804",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/31857594_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31857668_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/31857670_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/31857590_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31857669_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/31857592_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/31857593_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/31857594_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 28,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Glenwood Leather Shoulder with Tassel Detail",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/31857667_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Glenwood Leather Shoulder with Tassel Detail",
+      "preDiscountPrice": 368,
+      "price": 165.6,
+      "productId": "22415010",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-glenwood-leather-shoulder-with-tassel-detail?ID=22415010&swatchColor=Brillant W",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/30646010_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27141686_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27141690_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27141689_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27141687_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27141692_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27141695_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27141696_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27141697_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27141698_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27141701_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/30646011_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30646008_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/30646009_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/30646010_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 55,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27141670_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+      "preDiscountPrice": 238,
+      "price": 107.1,
+      "productId": "21039437",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-valley-stream-leather-buckle-shoulder-with-removable-strap?ID=21039437&swatchColor=Brilliant White",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27323957_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27323956_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27323955_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27323957_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 127,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27323953_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bella Small Leather Satchel Bag",
+      "preDiscountPrice": 295,
+      "price": 177,
+      "productId": "17824322",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-small-leather-satchel-bag?ID=17824322",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34908857_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34410964_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34410966_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34908857_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 19,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34410453_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+      "preDiscountPrice": 258,
+      "price": 144.48,
+      "productId": "25820539",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-quinn-large-pebbled-leather-tote-bag?ID=25820539&swatchColor=Crimson",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33256699_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33256700_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33256699_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 21,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33256698_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+      "preDiscountPrice": 158,
+      "price": 88.48,
+      "productId": "23099338",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-laila-extra-small-leather-crossbody?ID=23099338&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Mercerie Medium Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34463838_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Mercerie Medium Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34463837_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Mercerie Medium Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34463839_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Mercerie Medium Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34463836_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Mercerie Medium Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34463838_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 7,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Mercerie Medium Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34463835_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Mercerie Medium Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "24172803",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-mercerie-medium-shoulder-bag?ID=24172803",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/25517954_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/25517957_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/25517955_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/25517953_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/25517956_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/25517954_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 134,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lana Medium Pebble Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/25517947_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Lana Medium Pebble Leather Shoulder Bag",
+      "preDiscountPrice": null,
+      "price": 495,
+      "productId": "16570176",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-lana-medium-pebble-leather-shoulder-bag?ID=16570176&swatchColor=Dark Stone",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29698031_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/29698039_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/29698037_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/29698035_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29698041_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/29698033_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29698031_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": null,
+        "reviewCount": 0,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Lauren Ralph Lauren",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hanna Large Crosshatch Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/29697933_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Hanna Large Crosshatch Leather Satchel Bag",
+      "preDiscountPrice": 295,
+      "price": 132.75,
+      "productId": "26038426",
+      "promotions": [
+        {
+          "description": "Bonus Offer with Purchase",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/lauren-ralph-lauren-crosshatch-leather-large-hanna-satchel?ID=26038426",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/31342937_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/31342932_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/31342933_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/31342931_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/31342934_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31342935_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/31342937_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 26,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bellmore Small Shoulder with Bezel Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31342929_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bellmore Small Shoulder with Bezel Strap",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "20749455",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-bellmore-small-shoulder-with-bezel-strap?ID=20749455",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Luciene Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32474579_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Luciene Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32474578_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Luciene Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32474580_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Luciene Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32474579_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 31,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Luciene Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/32474551_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Luciene Leather Tote Bag",
+      "preDiscountPrice": 368,
+      "price": 165.6,
+      "productId": "22015624",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-luciene-leather-tote-bag?ID=22015624&swatchColor=Winter White",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33888613_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33888609_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33888610_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33888611_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33888599_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33888612_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33888613_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 16,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33888596_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Women's Percale Small Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "23737131",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-womens-percale-small-shoulder-bag?ID=23737131",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/26827107_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/26827111_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/26827106_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/26827104_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34624127_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34624128_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/26827108_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/26827107_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 34,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "kate spade new york",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/26827105_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+      "preDiscountPrice": 328,
+      "price": 196.8,
+      "productId": "18435911",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/kate-spade-new-york-hudson-small-pebbled-leather-flap-shoulder-bag?ID=18435911&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34586172_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32826028_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32826008_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32826013_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32826014_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/32826012_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/35025612_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34586172_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.1,
+        "reviewCount": 89,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Clearance",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Patricia Nash",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Serafina Extra-Large Leather Kisslock Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32826023_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Serafina Extra-Large Leather Kisslock Bag",
+      "preDiscountPrice": null,
+      "price": 221.4,
+      "productId": "22299397",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/patricia-nash-serafina-extra-large-leather-kisslock-bag?ID=22299397&swatchColor=Oxblood",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34908858_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34188762_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34188783_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34188767_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33752876_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34908858_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 80,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34188552_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+      "preDiscountPrice": 228,
+      "price": 99,
+      "productId": "23099337",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-maeve-small-east-west-pocket-handbag?ID=23099337&swatchColor=Pale Gold",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34792175_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34792173_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34792172_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34792174_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34792175_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 26,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34792171_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Savoie Large Leather Tote Bag",
+      "preDiscountPrice": 268,
+      "price": 120.6,
+      "productId": "25092809",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-savoie-large-leather-tote-bag?ID=25092809&swatchColor=Lotus",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32041820_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32042186_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/32042185_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32042184_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32042183_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32041819_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40 ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32041820_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 193,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Empire Large Soft Leather Carryall Bag 40",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32042180_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Empire Large Soft Leather Carryall Bag 40",
+      "preDiscountPrice": null,
+      "price": 695,
+      "productId": "19344712",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-empire-large-soft-leather-carryall-bag-40?ID=19344712&swatchColor=Brass/Maple",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Lafayette Leather Tote ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/9688976_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Tote ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/19158303_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Tote ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/19158306_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Tote ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/19158308_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Leather Tote ",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/9688976_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 30,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lafayette Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/19158300_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Lafayette Leather Tote",
+      "preDiscountPrice": 348,
+      "price": 156.6,
+      "productId": "18399957",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-lafayette-leather-tote?ID=18399957",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27136999_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27136989_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27136990_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27136991_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27136992_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27136993_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27136995_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27136996_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27136997_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27136998_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27136999_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.9,
+        "reviewCount": 23,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Roslyn Top Handle Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27136986_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Roslyn Top Handle Satchel",
+      "preDiscountPrice": 398,
+      "price": 179.1,
+      "productId": "17850800",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-roslyn-top-handle-satchel?ID=17850800&swatchColor=Black/gold",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30519428_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/30519430_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/30519429_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/30519431_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/30519432_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30519428_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 64,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Lauren Ralph Lauren",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Marcy Large Embossed Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/30519410_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Marcy Large Embossed Satchel Bag",
+      "preDiscountPrice": null,
+      "price": 495,
+      "productId": "18874801",
+      "promotions": null,
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/lauren-ralph-lauren-marcy-large-embossed-leather-satchel-bag?ID=18874801&swatchColor=Refined Navy",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Batiste Triple Compartment Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/31615322_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Batiste Triple Compartment Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/31615323_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Batiste Triple Compartment Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/31615326_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Batiste Triple Compartment Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/31615324_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Batiste Triple Compartment Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/31615322_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.8,
+        "reviewCount": 6,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Batiste Triple Compartment Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31615325_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Batiste Triple Compartment Leather Shoulder Bag",
+      "preDiscountPrice": 468,
+      "price": 210.6,
+      "productId": "23434117",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-batiste-triple-compartment-leather-shoulder-bag?ID=23434117",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31592868_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/31592870_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31592869_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/31592872_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/31592871_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/31592867_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31592868_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 34,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Malverne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/31592873_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Malverne Crossbody Bag",
+      "preDiscountPrice": 328,
+      "price": 147.6,
+      "productId": "21168396",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-malverne-crossbody-bag?ID=21168396&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Zora Top Handle Medium Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/35088191_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Zora Top Handle Medium Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/35094045_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Zora Top Handle Medium Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/35094048_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Zora Top Handle Medium Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/35088190_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Zora Top Handle Medium Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/35088191_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 127,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Clearance",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Patricia Nash",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Zora Top Handle Medium Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/35094044_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Zora Top Handle Medium Crossbody Bag",
+      "preDiscountPrice": null,
+      "price": 89.4,
+      "productId": "21980051",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/patricia-nash-zora-top-handle-medium-crossbody-bag?ID=21980051&swatchColor=French Hydrangeas",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32965750_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/32336117_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32965754_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/32336112_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32336114_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/32336115_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32336116_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32965750_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 16,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Lauren Ralph Lauren",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bradley Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32336118_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Bradley Large Pebbled Leather Tote Bag",
+      "preDiscountPrice": null,
+      "price": 450,
+      "productId": "22030100",
+      "promotions": null,
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/lauren-ralph-lauren-bradley-large-pebbled-leather-tote-bag?ID=22030100&swatchColor=Lauren Tan",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Sloane Street Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/9688911_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Street Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/31969380_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Street Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33505280_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Street Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31969379_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Sloane Street Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/9688911_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.9,
+        "reviewCount": 8,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Radley London",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Sloane Street Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/31969376_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Sloane Street Medium Leather Shoulder Bag",
+      "preDiscountPrice": 268,
+      "price": 187.6,
+      "productId": "21585411",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/radley-london-sloane-street-medium-leather-shoulder-bag?ID=21585411",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34724927_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34908762_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34908764_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34724925_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34724924_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34724926_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34724927_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.8,
+        "reviewCount": 5,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": null,
+      "brand": "Lauren Ralph Lauren",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Leather Large Blaike Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34724923_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Leather Large Blaike Satchel Bag",
+      "preDiscountPrice": null,
+      "price": 450,
+      "productId": "24577072",
+      "promotions": null,
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/lauren-ralph-lauren-leather-blaike-satchel-bag?ID=24577072&swatchColor=Caramel",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Michael Kors Laila Small Signature Logo Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33257551_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Laila Small Signature Logo Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33257552_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Laila Small Signature Logo Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33257551_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 49,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Laila Small Signature Logo Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33257550_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Michael Kors Laila Small Signature Logo Crossbody Bag",
+      "preDiscountPrice": 158,
+      "price": 88.48,
+      "productId": "23189653",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-laila-extra-small-signature-logo-crossbody-bag?ID=23189653&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Athani Large Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32191753_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Athani Large Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32191756_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Athani Large Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/32191755_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Athani Large Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/32191754_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Athani Large Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32191753_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 70,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Patricia Nash",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Athani Large Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/32191751_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Athani Large Leather Shoulder Bag",
+      "preDiscountPrice": 249,
+      "price": 149.4,
+      "productId": "21691700",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/patricia-nash-athani-large-leather-shoulder-bag-created-for-macys?ID=21691700&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Blake Gardens Large Leather Ziptop Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34075942_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Blake Gardens Large Leather Ziptop Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34075943_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Blake Gardens Large Leather Ziptop Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34075941_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Blake Gardens Large Leather Ziptop Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34075942_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 1,
+        "reviewCount": 1,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "badges": [
+        {
+          "imageUrl": null,
+          "label": "Limited-Time Special",
+          "type": "limited_time"
+        }
+      ],
+      "brand": "Radley London",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Blake Gardens Large Leather Ziptop Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34075940_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "isSponsored": false,
+      "name": "Blake Gardens Large Leather Ziptop Tote Bag",
+      "preDiscountPrice": 368,
+      "price": 220.8,
+      "productId": "24043206",
+      "promotions": [
+        {
+          "description": "$10 Star Money for $100",
+          "discountPercentage": 40,
+          "endDate": null,
+          "type": "Star Money"
+        }
+      ],
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/radley-london-blake-gardens-large-leather-ziptop-tote-bag?ID=24043206&swatchColor=Black",
+      "videos": []
+    }
+  ],
+  "recommendations": null,
+  "relatedSearches": null,
+  "searchMetadata": {
+    "query": "designer handbags",
+    "resultsDisplayed": 64,
+    "searchType": "keyword",
+    "searchUrl": "",
+    "totalResults": 0
+  },
+  "sponsoredProducts": null
+}

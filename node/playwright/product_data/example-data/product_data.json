@@ -1,0 +1,135 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 4,
+    "reviewCount": 965,
+    "worstRating": 0
+  },
+  "availability": "in_stock",
+  "brand": "Macy's",
+  "category": "Jewelry & Watches",
+  "currency": "USD",
+  "description": "Graduated openwork hearts are accented with sparkling diamonds on this glamorous sterling silver pendant necklace.",
+  "features": [
+    "1/10 Carat Diamond Necklace",
+    "Diamond Color Rating Code: I-J",
+    "Diamond Clarity Rating Code: I3",
+    "Diamond Shape: Round",
+    "Set in sterling silver",
+    "Approx. length: 18\"; approx. drop: 1\"",
+    "Spring ring clasp closure; cable link chain",
+    "Sign up for Macy's WorryNoMore® Jewelry & Watch Protection program within 30 days of purchase. Before delivery, call Customer Service 1-800-289-6229 to sign up. After delivery, visit a Macy's store with your dated receipt and jewelry purchase to sign up.",
+    "Free in-store jewelry cleaning at participating Macy's. No purchase necessary. Does not include repairs or professional services.",
+    "Photo may have been enlarged and/or enhanced.",
+    "Almost all gemstones have been treated to enhance their beauty and require special care.",
+    "All gemstone carat weights (ct. t.w.), if mentioned, are approximate; variance may be .05 carat",
+    "Gemstone Treatment & Care Guide",
+    "Financing & WorryNoMore Protection Program Terms For Fine Jewelry",
+    "Online Jewelry Repair",
+    "Wedding & Engagement Ring Guide",
+    "Diamond Buying Guide"
+  ],
+  "images": [
+    {
+      "alt_text": "Macy's Diamond Multi-Heart 18\" Pendant Necklace (1/10 ct. t.w.) in Sterling Silver",
+      "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/30313252_fpx.tif"
+    },
+    {
+      "alt_text": "Macy's Diamond Multi-Heart 18\" Pendant Necklace (1/10 ct. t.w.) in Sterling Silver",
+      "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/30333754_fpx.tif"
+    },
+    {
+      "alt_text": "Macy's Diamond Multi-Heart 18\" Pendant Necklace (1/10 ct. t.w.) in Sterling Silver",
+      "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/15501752_fpx.tif"
+    },
+    {
+      "alt_text": "Macy's Diamond Multi-Heart 18\" Pendant Necklace (1/10 ct. t.w.) in Sterling Silver",
+      "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/30333632_fpx.tif"
+    }
+  ],
+  "name": "Diamond Multi-Heart 18\" Pendant Necklace (1/10 ct. t.w.) in Sterling Silver",
+  "preDiscountPrice": 99,
+  "price": 38.99,
+  "productId": "10227219",
+  "reviews": [
+    {
+      "author": "Anne",
+      "content": "It’s very beautiful.  My Granddaughter loves it.",
+      "date": "2026-01-23",
+      "rating": 5,
+      "title": "It’s very beautiful. My Granddaughter..."
+    },
+    {
+      "author": "Lady in Atlanta",
+      "content": "I have a hard time fastening the hook. It's to small for me to hook alone. A beautiful necklace",
+      "date": "2025-12-27",
+      "rating": 3,
+      "title": "I have a hard time..."
+    },
+    {
+      "author": "Smoking Jon",
+      "content": "Love the style and quality!",
+      "date": "2025-12-15",
+      "rating": 5,
+      "title": "Love the style and quality!"
+    },
+    {
+      "author": "Beautiful",
+      "content": "This is a beautiful necklace that did not disappoint. Great for anyone who love hearts. The only downside was the packaging it came in a drawstring bag a box would have been a much better option .",
+      "date": "2025-12-10",
+      "rating": 4,
+      "title": "This is a beautiful necklace..."
+    },
+    {
+      "author": "jan",
+      "content": "beautiful",
+      "date": "2025-12-04",
+      "rating": 5,
+      "title": "beautiful"
+    },
+    {
+      "author": "Kay T",
+      "content": "Nice and lightweight able to wear daily",
+      "date": "2025-12-01",
+      "rating": 3,
+      "title": "Nice and lightweight able to..."
+    },
+    {
+      "author": "MARY",
+      "content": "My Grand daughter loves this",
+      "date": "2025-11-24",
+      "rating": 5,
+      "title": "My Grand daughter loves this"
+    },
+    {
+      "author": "veejer69",
+      "content": "Okay but not like pictures",
+      "date": "2025-11-23",
+      "rating": 3,
+      "title": "Okay but not like pictures"
+    }
+  ],
+  "seller": {
+    "name": "Macy's",
+    "rating": null,
+    "url": "https://www.macys.com"
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "842771116449USA"
+    }
+  ],
+  "specifications": [
+    {
+      "key": "Web ID",
+      "value": "10227219"
+    }
+  ],
+  "url": "https://www.macys.com/shop/product/diamond-multi-heart-18-pendant-necklace-1-10-ct.-t.w.-in-sterling-silver?ID=10227219",
+  "videos": [
+    {
+      "url": "https://slimages.macysassets.com/is/content/MacysInc/6090066769001-AVS.m3u8?packagedStreaming=true"
+    }
+  ]
+}

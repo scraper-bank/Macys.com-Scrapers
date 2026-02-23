@@ -1,0 +1,3007 @@
+{
+  "breadcrumbs": null,
+  "pagination": {
+    "currentPage": 1,
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "nextPageUrl": "https://www.macys.com/shop/featured/designer-handbags/Pageindex/2",
+    "previousPageUrl": null,
+    "totalPages": null
+  },
+  "products": [
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 321,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27260047_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27260042_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27260045_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Medium Leather Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27260046_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Bella Medium Leather Shoulder Bag",
+      "preDiscountPrice": 450,
+      "price": 270,
+      "productId": "19003279",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-medium-leather-shoulder-bag?ID=19003279",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 80,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34908858_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34188552_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34188762_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34188783_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34188767_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33752876_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Boxed Maeve Large East West Pocket Crossbody with Card Case",
+      "preDiscountPrice": 228,
+      "price": 99,
+      "productId": "23099337",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-maeve-small-east-west-pocket-handbag?ID=23099337&swatchColor=Pale Gold",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 45,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Emilia Large East West Center Zip Pocket Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34206649_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Pocket Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34206647_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Pocket Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34206648_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Pocket Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34206651_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Pocket Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34206650_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Emilia Large East West Center Zip Pocket Tote Bag",
+      "preDiscountPrice": 298,
+      "price": 99,
+      "productId": "24085132",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-emilia-extra-large-east-west-zip-pocket-tote-bag?ID=24085132&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 203,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31858635_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31858615_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31858618_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31858619_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Adele Bucket Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/31858620_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Adele Bucket Bag",
+      "preDiscountPrice": 198,
+      "price": 118.8,
+      "productId": "21227299",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-adele-bucket-bag?ID=21227299&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 4,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Lauren Ralph Lauren",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33504888_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33504879_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33504890_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33504889_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Leather Medium Tasha East-West Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33504887_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Leather Medium Tasha East-West Bag",
+      "preDiscountPrice": 325,
+      "price": 127.43,
+      "productId": "23635585",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/lauren-ralph-lauren-tasha-medium-east-west-bag?ID=23635585",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 171,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/27220554_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27220548_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27220556_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27220555_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Bella Small Leather Crossbody Bag",
+      "preDiscountPrice": 195,
+      "price": 117,
+      "productId": "19003277",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-small-leather-crossbody-bag?ID=19003277",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 127,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27323957_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27323953_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27323956_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Leather Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27323955_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Bella Small Leather Satchel Bag",
+      "preDiscountPrice": 295,
+      "price": 177,
+      "productId": "17824322",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-small-leather-satchel-bag?ID=17824322",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 145,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27323962_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27323958_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27323960_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Bella Small Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27323961_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Bella Small Pebbled Leather Tote Bag",
+      "preDiscountPrice": 295,
+      "price": 177,
+      "productId": "19003280",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-bella-small-pebbled-leather-tote-bag?ID=19003280",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 65,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34211467_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34211466_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Small Emilia Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34211468_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Small Emilia Satchel Bag",
+      "preDiscountPrice": 258,
+      "price": 99,
+      "productId": "24085139",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-emilia-satchel-small-bag?ID=24085139",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 19,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34908857_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34410453_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34410964_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34410966_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Quinn Large Pebbled Leather Tote Bag",
+      "preDiscountPrice": 258,
+      "price": 144.48,
+      "productId": "25820539",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-quinn-large-pebbled-leather-tote-bag?ID=25820539&swatchColor=Crimson",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34900639_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34900626_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34900642_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Leather Small Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34900641_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Laila Leather Small Satchel Bag",
+      "preDiscountPrice": null,
+      "price": 258,
+      "productId": "24607455",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-laila-leather-small-satchel-bag?ID=24607455&swatchColor=Rosewood",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 21,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33256699_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33256698_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33256700_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Laila Extra Small Leather Crossbody Bag",
+      "preDiscountPrice": 158,
+      "price": 88.48,
+      "productId": "23099338",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-laila-extra-small-leather-crossbody?ID=23099338&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 100,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Taryn Large Leather Tote bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33258927_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Taryn Large Leather Tote bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33258926_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Taryn Large Leather Tote bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33258928_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Taryn Large Leather Tote bag",
+      "preDiscountPrice": 258,
+      "price": 99,
+      "productId": "23098979",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-taryn-large-leather-tote-bag?ID=23098979&swatchColor=Pale Gold",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 47,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33258738_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33258736_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33258737_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Small Top Zip Pouchette Crossbody Bag",
+      "preDiscountPrice": 228,
+      "price": 127.68,
+      "productId": "23159580",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-small-top-zip-pouchette-crossbody-bag?ID=23159580&swatchColor=Luggage",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 18,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Jet Set Small Continental Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33774697_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Jet Set Small Continental Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33774696_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Jet Set Small Continental Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33774699_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Jet Set Small Continental Crossbody Bag",
+      "preDiscountPrice": 158,
+      "price": 88.48,
+      "productId": "23463404",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-jet-set-small-continental-crossbody-bag?ID=23463404&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 8,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34856788_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34856789_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34856786_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34856785_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lourdes Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34856787_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Lourdes Small Crossbody Bag",
+      "preDiscountPrice": 198,
+      "price": 89.1,
+      "productId": "24390846",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-lourdes-small-crossbody-bag?ID=24390846&swatchColor=Black/Gold",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 31,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32538520_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32538518_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32538513_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32538503_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/32538497_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Baldwin Laser-cut Mini Shoulder Bag",
+      "preDiscountPrice": 348,
+      "price": 156.6,
+      "productId": "22315069",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-laser-cut-mini-shoulder-bag?ID=22315069&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 14,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/9688911_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31922239_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/31922246_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/31922247_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31922248_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/31922249_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Quilted Denim Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32816423_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Voyage Quilted Denim Hobo Bag",
+      "preDiscountPrice": 198,
+      "price": 118.8,
+      "productId": "21450579",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-voyage-quilted-denim-hobo-bag?ID=21450579",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 87,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Emilia Small Saddle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34211504_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Small Saddle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34211500_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Small Saddle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34211505_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Small Saddle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34211503_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Small Saddle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34211502_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Emilia Small Saddle Crossbody Bag",
+      "preDiscountPrice": 198,
+      "price": 79.2,
+      "productId": "24085159",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-emilia-small-slip-pockets-saddle-crossbody-bag?ID=24085159&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 55,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/30646010_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27141670_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27141686_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/27141690_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27141689_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27141687_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/27141692_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/27141695_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27141696_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27141697_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27141698_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/27141701_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/30646011_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30646008_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/30646009_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Valley Stream Leather Buckle Shoulder with Removable Strap",
+      "preDiscountPrice": 238,
+      "price": 107.1,
+      "productId": "21039437",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-valley-stream-leather-buckle-shoulder-with-removable-strap?ID=21039437&swatchColor=Brilliant White",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 35,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32538539_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/32538537_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/32538538_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/32538542_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Large Laser-cut Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/32538540_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Baldwin Large Laser-cut Shoulder Bag",
+      "preDiscountPrice": 448,
+      "price": 201.6,
+      "productId": "17850814",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-large-laser-cut-shoulder-with-leather-wrapped-rounded-handle?ID=17850814&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 12,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33770395_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33770393_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/33770394_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33770396_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33770398_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Baldwin Micro Crossbody Bag with Charm Hangoff",
+      "preDiscountPrice": 258,
+      "price": 116.1,
+      "productId": "24229956",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-micro-crossbody-bag-with-charm-hangoff?ID=24229956",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 28,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "kate spade new york",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hudson Small Pebbled Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/27114189_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/27114183_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/27114186_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/27114188_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/27114187_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Hudson Small Pebbled Leather Crossbody Bag",
+      "preDiscountPrice": 258,
+      "price": 154.8,
+      "productId": "17663099",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/kate-spade-new-york-hudson-small-pebbled-leather-messenger-crossbody?ID=17663099&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 74,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34211477_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34211475_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34211476_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34211479_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Emilia Large East West Center Zip Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34211478_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Emilia Large East West Center Zip Tote Bag",
+      "preDiscountPrice": 298,
+      "price": 99,
+      "productId": "24085141",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-emilia-extra-large-east-west-center-zip-tote-bag?ID=24085141&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 14,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34454734_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34454730_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34454732_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34454731_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34740907_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34740906_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Malverne Convertible Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34454733_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Malverne Convertible Small Crossbody Handbag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "24404694",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-malverne-convertible-small-crossbody-handbag?ID=24404694&swatchColor=Sand",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 26,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34792175_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34792171_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34792173_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34792172_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Savoie Large Leather Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34792174_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Savoie Large Leather Tote Bag",
+      "preDiscountPrice": 268,
+      "price": 120.6,
+      "productId": "25092809",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-savoie-large-leather-tote-bag?ID=25092809&swatchColor=Lotus",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 18,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Maybelle Small Crossbody Strap Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34458702_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Strap Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34458700_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Strap Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34458695_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Strap Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34458698_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Strap Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34458704_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Maybelle Small Crossbody Strap Bag",
+      "preDiscountPrice": 178,
+      "price": 66.75,
+      "productId": "23281938",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-maybelle-small-crossbody-strap-bag?ID=23281938&swatchColor=Black/gold",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 4,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Kosette Mini Shoulder Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34600557_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Kosette Mini Shoulder Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34600554_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Kosette Mini Shoulder Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34600556_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Kosette Mini Shoulder Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34600555_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Kosette Mini Shoulder Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34600558_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Kosette Mini Shoulder Handbag",
+      "preDiscountPrice": null,
+      "price": 82.8,
+      "productId": "24390847",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-kosette-mini-shoulder-handbag?ID=24390847&swatchColor=Pink",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 33,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Nouvelle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34458599_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34458598_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34458596_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34458595_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34458597_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Nouvelle Crossbody Bag",
+      "preDiscountPrice": 198,
+      "price": 74.25,
+      "productId": "24001855",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-mercerie-medium-shoulder-handbag?ID=24001855&swatchColor=Black/silver",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 397,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "COACH",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/35835014_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/35835008_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/35835015_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/35835009_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/35835007_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/35835012_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/35835011_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/35835010_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Brooklyn Medium Leather Shoulder Bag 28",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/35835013_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Brooklyn Medium Leather Shoulder Bag 28",
+      "preDiscountPrice": null,
+      "price": 295,
+      "productId": "18688422",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/coach-brooklyn-medium-leather-shoulder-bag-28?ID=18688422&swatchColor=Brass/Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 1,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "DKNY",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Louisa Mini Logo Charm Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/9688911_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Louisa Mini Logo Charm Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/32650353_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Louisa Mini Logo Charm Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/32650355_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Louisa Mini Logo Charm Satchel",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32650356_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Louisa Mini Logo Charm Satchel",
+      "preDiscountPrice": 138,
+      "price": 62.1,
+      "productId": "21998899",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/dkny-louisa-mini-logo-charm-satchel?ID=21998899&swatchColor=Black/silver",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.7,
+        "reviewCount": 110,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/31951688_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/28978200_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/28978202_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/28978201_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/28978203_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/28978204_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/29218782_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Small Leather Convertible Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/30030627_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Taryn Small Leather Convertible Crossbody",
+      "preDiscountPrice": 198,
+      "price": 110.88,
+      "productId": "18936791",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-taryn-small-leather-convertible-crossbody?ID=18936791",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 203,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Winston Large Leather Zip-Top Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34409262_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Winston Large Leather Zip-Top Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34409261_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Winston Large Leather Zip-Top Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34409264_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Winston Large Leather Zip-Top Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34409263_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Winston Large Leather Zip-Top Tote Bag",
+      "preDiscountPrice": 228,
+      "price": 127.68,
+      "productId": "15955623",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-medium-leather-top-zip-pocket-tote?ID=15955623&swatchColor=Chocolate",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 28,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Nouvelle Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34458606_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34458604_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34458607_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34458603_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nouvelle Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34458605_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Nouvelle Tote",
+      "preDiscountPrice": 228,
+      "price": 85.5,
+      "productId": "24001854",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-mercerie-large-shoulder-handbag?ID=24001854",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 34,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "kate spade new york",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/26827107_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/26827105_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/26827111_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/26827106_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/26827104_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34624127_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/34624128_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/26827108_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Hudson Small Pebbled Leather Flap Shoulder Bag",
+      "preDiscountPrice": 328,
+      "price": 196.8,
+      "productId": "18435911",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/kate-spade-new-york-hudson-small-pebbled-leather-flap-shoulder-bag?ID=18435911&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 19,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "DKNY",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Margot Crescent Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34188114_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margot Crescent Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34188092_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margot Crescent Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34188119_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margot Crescent Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34188120_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Margot Crescent Small Crossbody Bag",
+      "preDiscountPrice": 168,
+      "price": 63,
+      "productId": "23282062",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/dkny-margot-crescent-small-crossbody-bag?ID=23282062&swatchColor=Black/gold",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 32,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Jet Set Small Camera Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34409385_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Jet Set Small Camera Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34409384_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Jet Set Small Camera Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34409387_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Jet Set Small Camera Crossbody Bag",
+      "preDiscountPrice": 158,
+      "price": 88.48,
+      "productId": "23099322",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-jet-set-small-camera-crossbody?ID=23099322&swatchColor=Oxblood/Light Tonal",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3,
+        "reviewCount": 2,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Radley London",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Floribunda Mini Zip Top Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34885020_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Floribunda Mini Zip Top Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34884603_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Floribunda Mini Zip Top Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34884601_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Floribunda Mini Zip Top Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34884602_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Floribunda Mini Zip Top Crossbody Bag",
+      "preDiscountPrice": 288,
+      "price": 172.8,
+      "productId": "25060973",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/radley-london-floribunda-mini-zip-top-crossbody-bag?ID=25060973",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.9,
+        "reviewCount": 50,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Calvin Klein",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/26827934_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/26827947_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/26827954_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/26827955_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/26827956_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/26827957_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/26827932_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Fay Drawstring Hobo with Adjustable Web Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/26827933_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Fay Drawstring Hobo with Adjustable Web Strap",
+      "preDiscountPrice": 168,
+      "price": 100.8,
+      "productId": "17557990",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/calvin-klein-fay-drawstring-hobo-with-adjustable-web-strap?ID=17557990&swatchColor=Caramel",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 69,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34201990_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33258651_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33258652_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33258653_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/33258654_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33258655_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Women's Nolita Large Nubuck Hobo Shoulder Bag",
+      "preDiscountPrice": 398,
+      "price": 222.88,
+      "productId": "23098965",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-womens-nolita-large-nubuck-hobo-shoulder-bag?ID=23098965&swatchColor=Husk",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 107,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/17893623_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/28967088_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/28967091_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/28967092_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/28967094_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/28967096_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Taryn Large Leather Tote",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/29879151_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Taryn Large Leather Tote",
+      "preDiscountPrice": 258,
+      "price": 144.48,
+      "productId": "19923025",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-taryn-large-leather-tote?ID=19923025",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 49,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Calvin Klein",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Garnet Signature Triple Compartment Large Top Zipper Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/30195048_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Garnet Signature Triple Compartment Large Top Zipper Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/30194937_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Garnet Signature Triple Compartment Large Top Zipper Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/30195197_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Garnet Signature Triple Compartment Large Top Zipper Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/30194877_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Garnet Signature Triple Compartment Large Top Zipper Tote Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/30194976_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Garnet Signature Triple Compartment Large Top Zipper Tote Bag",
+      "preDiscountPrice": 178,
+      "price": 80.1,
+      "productId": "19879462",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/calvin-klein-garnet-signature-triple-compartment-top-zipper-tote?ID=19879462&swatchColor=Brown Khaki/Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 16,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33888613_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33888596_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33888609_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33888610_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33888611_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33888599_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Percale Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33888612_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Women's Percale Small Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "23737131",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-womens-percale-small-shoulder-bag?ID=23737131",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.9,
+        "reviewCount": 40,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34600576_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34600570_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34600573_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34600574_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lafayette Small Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34600572_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Lafayette Small Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 134.1,
+      "productId": "24352703",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-lafayette-small-shoulder-handbag?ID=24352703&swatchColor=Silver",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.5,
+        "reviewCount": 148,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Brahmin",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Margo Small Leather Melbourne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/9688911_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margo Small Leather Melbourne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34791980_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margo Small Leather Melbourne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34791665_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margo Small Leather Melbourne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34791664_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Margo Small Leather Melbourne Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34791666_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Margo Small Leather Melbourne Crossbody Bag",
+      "preDiscountPrice": null,
+      "price": 245,
+      "productId": "20571438",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/brahmin-melbourne-margo-embossed-leather-crossbody?ID=20571438&swatchColor=French Rose Melbourne",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 1.5,
+        "reviewCount": 2,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Josephine Leather Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34206365_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Josephine Leather Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34206361_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Josephine Leather Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34206362_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Josephine Leather Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34206366_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Josephine Leather Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34206363_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Josephine Leather Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34206364_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Josephine Leather Crossbody Handbag",
+      "preDiscountPrice": 278,
+      "price": 166.8,
+      "productId": "24256590",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-josephine-leather-crossbody-handbag?ID=24256590",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.9,
+        "reviewCount": 25,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Baldwin Laser-cut Micro Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/32521829_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Micro Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/34681066_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Micro Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34681043_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Micro Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34681042_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Micro Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34681044_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Baldwin Laser-cut Micro Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/34681045_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Baldwin Laser-cut Micro Crossbody Bag",
+      "preDiscountPrice": 238,
+      "price": 107.1,
+      "productId": "21998954",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-baldwin-lasercut-micro-leather-crossbody?ID=21998954",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 70,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Michael Kors Jet Set Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/33884834_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Jet Set Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33884833_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Michael Kors Jet Set Top Zip Pouchette Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33884836_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Michael Kors Jet Set Top Zip Pouchette Crossbody Bag",
+      "preDiscountPrice": 228,
+      "price": 99,
+      "productId": "23099343",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-kors-jet-set-top-zip-pouchette-crossbody-bag?ID=23099343&swatchColor=Chocolate",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.6,
+        "reviewCount": 29,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Voyage Messenger Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/26529334_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Messenger Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/26529326_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Messenger Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/26529328_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Messenger Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/26529332_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Voyage Messenger Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/26529331_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Voyage Messenger Bag",
+      "preDiscountPrice": 178,
+      "price": 106.8,
+      "productId": "22539661",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-voyage-messenger-bag?ID=22539661",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 2,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/29134667_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/29134687_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/29134692_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/29134693_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/29134694_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/29134695_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/29134697_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Setauket Leather & Suede Tote with Chain Strap",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/29134698_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Setauket Leather & Suede Tote with Chain Strap",
+      "preDiscountPrice": 368,
+      "price": 165.6,
+      "productId": "19161039",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-setauket-leather-suede-tote-with-chain-strap?ID=19161039&swatchColor=Cloud (Gre",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 103,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Calvin Klein",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/24706135_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/26245249_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/26245253_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/26245254_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/26245255_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/26245256_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/26245257_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Hadley Signature Colorblocked Adjustable Crossbody",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/21311551_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Hadley Signature Colorblocked Adjustable Crossbody",
+      "preDiscountPrice": 148,
+      "price": 88.8,
+      "productId": "17808981",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/calvin-klein-hadley-signature-colorblocked-adjustable-crossbody?ID=17808981&swatchColor=Brown Khaki/Caramel/Cherub White",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Jericho Sequin Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/33770453_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Jericho Sequin Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/33770447_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Jericho Sequin Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33770452_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Jericho Sequin Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33770448_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Jericho Sequin Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33770450_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Jericho Sequin Convertible Shoulder Bag",
+      "preDiscountPrice": 268,
+      "price": 120.6,
+      "productId": "23868533",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-jericho-sequin-convertible-shoulder-bag?ID=23868533",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 5,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Nolita Large Top Zip Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34908863_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nolita Large Top Zip Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34410449_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nolita Large Top Zip Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34410981_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nolita Large Top Zip Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34410982_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Nolita Large Top Zip Convertible Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34908859_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Nolita Large Top Zip Convertible Shoulder Bag",
+      "preDiscountPrice": 298,
+      "price": 166.88,
+      "productId": "24309233",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-nolita-large-top-zip-convertible-shoulder-bag?ID=24309233",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 9,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Simone Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34600593_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Simone Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34600600_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Simone Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34600589_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Simone Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/34600584_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Simone Small Crossbody Handbag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34600592_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Simone Small Crossbody Handbag",
+      "preDiscountPrice": 228,
+      "price": 136.8,
+      "productId": "24352702",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-simone-small-crossbody-handbag?ID=24352702&swatchColor=Blue Aura",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 36,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Laila Medium Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34411089_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Medium Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34410451_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Medium Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/7/optimized/34411087_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Laila Medium Satchel Bag",
+      "preDiscountPrice": 258,
+      "price": 144.48,
+      "productId": "24309230",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-laila-small-satchel-bag?ID=24309230&swatchColor=Husk",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 94,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "DKNY",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Thyme Medium Hobo Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/29051134_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Thyme Medium Hobo Bag",
+      "preDiscountPrice": 148,
+      "price": 66.6,
+      "productId": "19135371",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/dkny-thyme-medium-hobo-bag?ID=19135371&swatchColor=Black",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.4,
+        "reviewCount": 13,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "Donna Karan New York",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/33888622_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/33888615_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/33888621_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/33888620_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/33888616_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/8/optimized/33888618_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33888619_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Women's Baldwin Metallic Croco Mini Shoulder Bag",
+      "preDiscountPrice": 388,
+      "price": 174.6,
+      "productId": "23737130",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/donna-karan-new-york-womens-baldwin-metallic-croco-medium-shoulder-bag?ID=23737130",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.8,
+        "reviewCount": 103,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Laila Small Signature Logo Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/31666444_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Small Signature Logo Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/31666441_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Laila Small Signature Logo Satchel Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/5/optimized/31666445_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Laila Small Signature Logo Satchel Bag",
+      "preDiscountPrice": null,
+      "price": 198,
+      "productId": "20673743",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-laila-small-signature-logo-satchel?ID=20673743&swatchColor=Brown/Acorn",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.3,
+        "reviewCount": 49,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "MICHAEL Michael Kors",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Lydia Small Leather Flap Messenger",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/32111926_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lydia Small Leather Flap Messenger",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/30902226_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lydia Small Leather Flap Messenger",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/4/optimized/30902234_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lydia Small Leather Flap Messenger",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/30902233_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Lydia Small Leather Flap Messenger",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/6/optimized/30902236_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Lydia Small Leather Flap Messenger",
+      "preDiscountPrice": 358,
+      "price": 171.84,
+      "productId": "20185862",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/michael-michael-kors-lydia-small-leather-flap-messenger?ID=20185862",
+      "videos": []
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 2,
+        "worstRating": 0
+      },
+      "availability": "in_stock",
+      "brand": "KARL LAGERFELD PARIS",
+      "currency": "USD",
+      "description": "",
+      "features": [],
+      "images": [
+        {
+          "altText": "Maybelle Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/2/optimized/34792192_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/3/optimized/34792193_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/0/optimized/34792190_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/34792189_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        },
+        {
+          "altText": "Maybelle Small Crossbody Bag",
+          "url": "https://slimages.macysassets.com/is/image/MCY/products/1/optimized/34792191_fpx.tif?qlt=80,0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=jpeg&wid=342&hei=417"
+        }
+      ],
+      "name": "Maybelle Small Crossbody Bag",
+      "preDiscountPrice": 198,
+      "price": 118.8,
+      "productId": "24390845",
+      "reviews": [],
+      "seller": {
+        "name": "Macy's",
+        "rating": null,
+        "url": "https://www.macys.com"
+      },
+      "serialNumbers": [],
+      "specifications": [],
+      "url": "https://www.macys.com/shop/product/karl-lagerfeld-paris-maybelle-small-crossbody-bag?ID=24390845",
+      "videos": []
+    }
+  ],
+  "recommendations": null,
+  "relatedSearches": null,
+  "searchMetadata": {
+    "query": "designer handbags",
+    "resultsDisplayed": 60,
+    "searchType": "keyword",
+    "searchUrl": "",
+    "totalResults": 500
+  },
+  "sponsoredProducts": null
+}
